@@ -2,4 +2,4 @@
 
 Pagina local creada
 
-[volver](Home.md)
+[volver](Home)
